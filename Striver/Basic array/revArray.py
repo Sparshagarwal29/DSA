@@ -1,6 +1,6 @@
 # reverse the given array 
 
-# this is not optimal , time complexity is O(N)
+# brite force , time complexity is O(N)
 n = int(input("enter the size elements "))
 arr =[ int(input("enter the array elements ")) for _ in range(n)]
 revarr = []

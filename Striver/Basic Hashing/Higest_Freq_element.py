@@ -1,5 +1,4 @@
-# finding the elemet which has the most occuring value in the elemet , if two value occur the same number of time retuen the smallest among them 
-
+# finding the element which has the most occuring value in the element , if two value occur the same number of time return the smallest among them 
 
 # brute force approch --> O(N^2) time completixity and O(1) space complexity 
 
@@ -65,7 +64,7 @@ class optimalapproch:
 
         if len(nums) == 0:
             return -1
-        frequency:dict[int,int] = {}
+        frequency= {}
         answer = nums[0]
         maxfrequency = 0 
 

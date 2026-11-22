@@ -8,15 +8,16 @@
 # Hence, return 5 as the GCD.
 
 
-a = int(input("Enter a number: "))
-b = int(input("Enter a number: "))
-
-while a > 0 and b > 0 :
-    if a > b :
-        a = a % b 
-    else: 
-        b = b % a 
-if a == 0:
-    print(b) 
-else: 
-    print(a)
+class soln:
+    a = int(input("Enter a number: "))
+    b = int(input("Enter a number: "))
+    def gcd(self,a,b):
+        while a > 0 and b > 0 :
+            if a > b :
+                a = a % b 
+            else: 
+                b = b % a 
+        if a == 0:
+            print(b) 
+        else: 
+            print(a) 
