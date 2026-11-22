@@ -18,3 +18,16 @@ def isAnagram_optimal(s,t):
 
 
 print(isAnagram(s="rat",t="car"))
+
+
+class Solution:
+    def isAnagram(self, s: str, t: str):
+        if len(s) != len(t):
+            return False
+        hash_map = {}
+        hash_map1 = {}
+        for i in range(len(s)):
+            hash_map[s[i]] = hash_map.get(s[i],0)+1
+            hash_map1[t[i]] = hash_map1.get(t[i],0)+1
+        if hash_map1 == hash_map :
+            return True

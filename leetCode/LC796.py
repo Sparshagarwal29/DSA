@@ -4,6 +4,7 @@
 
 
 # eg -> s=  abcde  goal = cdeab , s+s = abcdeabcde  {looking closly we can see goal is presnt in s+s so yehh that the game}
+# time complexity ==> O(N)  ans space is also O(N)
 class soln:
     def rotateString(self,s,goal):
         if len(s) != len(goal):
