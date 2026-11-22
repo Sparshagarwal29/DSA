@@ -1,3 +1,9 @@
+# reverse a string 
+# Example 1:
+# Input: s = ["h","e","l","l","o"]
+# Output: ["o","l","l","e","h"]
+
+
 class solution:
     def reverse_string(self,s):
         if(len(s)) == 0 :
