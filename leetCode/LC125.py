@@ -36,3 +36,10 @@ class soln:
                 left +=1 
                 right -=1 
             return True
+
+
+class recustion_soln:
+    def isPalindrome(self,s,left,right):
+        if right is None:
+            right = len(s) -1 
+        if left>
