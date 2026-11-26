@@ -15,3 +15,14 @@ class solution:
             s[left],s[right] = s[right],s[left]
             left +=1 
             right -=1 
+
+class recusion_soln:
+    def reverseString(self, s, left, right) -> None:
+        if right is None:
+            right = len(s) - 1
+            
+        if left >= right:
+            return
+            
+        s[left], s[right] = s[right], s[left]
+        self.reverseString(s, left + 1, right - 1)
