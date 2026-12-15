@@ -6,10 +6,10 @@
 
 # eg : --[64, 25, 12, 22, 11]
 
-# time complexity --> O()
+# time complexity --> O(N^2)
 class SelectionSort:
     def selection_sort(self, arr):
-        n = len(arr)
+        n = len(arr)  
         for i in range(n-1):
             min_index = i 
             for j in range(i+1,n):
