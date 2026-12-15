@@ -4,7 +4,7 @@
 #  time comlexity --> O(N^2)
 # works on adjacent elements    
 
-# Brute force soln 
+# Brute force soln --> O(N^2)
 class soln:
     def bubble_Sort(self,arr):
         n = len(arr)
@@ -14,4 +14,17 @@ class soln:
                     arr[j],arr[j+1] = arr[j+1],arr[j]
         return arr
 
+# optimal soln 
 
+class optimalsoln:
+    def bubble_Sort(self,arr):
+        n = len(arr)
+        for i in range(n-1):
+            didswap = 0 
+            for j in range(n-i-1):
+                if arr[j] > arr[j+1]:
+                    arr[j],arr[j+1] = arr[j+1],arr[j]
+                    didswap = 1
+            if didswap == 0:
+                break
+        return arr
