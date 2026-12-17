@@ -9,7 +9,7 @@ def merge_sort(arr: list[int]) -> list[int]:
         return arr
     temp = [0] * n  # this is to create a tem arr of the same size as the original array to store the merged result
 
-    def sort_range(left: int, right: int) -> None:
+    def sort_range(left, right) :
         if left >= right:
             return
 
@@ -21,8 +21,10 @@ def merge_sort(arr: list[int]) -> list[int]:
 
         merge(left, mid, right)
 
-    def merge(left: int, mid: int, right: int) -> None:
-        i, j, k = left, mid + 1, left
+    def merge(left, mid, right) :
+        i = left
+        j = mid + 1
+        k = left
 
         while i <= mid and j <= right:
             if arr[i] <= arr[j]:
