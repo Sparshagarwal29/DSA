@@ -1,3 +1,5 @@
+# sivere of enatosthers or • Simple Sieve algorithm
+
 import math 
 n =int(input("enter the number"))
 if n < 2:
